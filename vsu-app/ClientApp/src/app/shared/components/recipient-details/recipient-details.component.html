@@ -81,12 +81,6 @@
   </div>
   <div class="checkbox-container" [class.is-disabled]="isDisabled">
     <label class="inline-label inline-checkbox">
-      <input type="checkbox" [value]="true" name="courtAppearances" formControlName="courtAppearances" (change)="checkAtLeastOneNotification()">
-      <span>Updates on all criminal court appearances (e.g. above updates/results plus administrative court dates)</span>
-    </label>
-  </div>
-  <div class="checkbox-container" [class.is-disabled]="isDisabled">
-    <label class="inline-label inline-checkbox">
       <input type="checkbox" [value]="true" name="courtOrders" formControlName="courtOrders" (change)="checkAtLeastOneNotification()">
       <span>Criminal court orders issued (e.g. bail, probation, etc.)</span>
     </label>
